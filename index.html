@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Happy New Year 2027 — Pertunjukan Kembang Api</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Kanvas Utama Langit Malam & Kembang Api -->
+  <canvas id="fireworksCanvas" aria-label="Animasi kembang api malam tahun baru 2027"></canvas>
+
+  <!-- Cahaya Ambient Bulan & Horizon -->
+  <div class="sky-atmosphere" aria-hidden="true">
+    <div class="moon-glow"></div>
+    <div class="horizon-glow"></div>
+  </div>
+
+  <!-- Petunjuk Interaksi Atas -->
+  <header class="top-hint" id="topHint">
+    <span class="hint-dot"></span>
+    <span>Klik atau ketuk langit di mana saja untuk meluncurkan kembang api</span>
+  </header>
+
+  <!-- Konten Utama Tahun Baru (Tidak menghalangi klik kanvas) -->
+  <main class="hero-overlay">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Malam Pergantian Tahun</p>
+      <h1 class="hero-title" aria-label="Happy New Year 2027">
+        <span class="title-line">HAPPY NEW YEAR</span>
+        <span class="title-year">2027</span>
+      </h1>
+      <p class="hero-subtitle">
+        Semoga tahun yang baru dipenuhi cahaya, cinta, harapan, dan kebahagiaan.
+      </p>
+    </div>
+  </main>
+
+  <!-- Panel Kontrol Mengambang -->
+  <nav class="control-dock" aria-label="Kontrol pertunjukan kembang api">
+    <button type="button" id="btnLaunch" class="btn btn-primary">
+      <span class="btn-icon" aria-hidden="true">🎆</span>
+      <span>NYALAKAN KEMBANG API</span>
+    </button>
+
+    <div class="control-group">
+      <button type="button" id="btnAuto" class="btn btn-toggle" aria-pressed="false" title="Pertunjukan Otomatis">
+        <span class="btn-icon" aria-hidden="true">✨</span>
+        <span class="btn-label">Otomatis</span>
+        <span class="status-pill" id="autoStatus">OFF</span>
+      </button>
+
+      <button type="button" id="btnSfx" class="btn btn-toggle is-active" aria-pressed="true" title="Suara Ledakan Kembang Api">
+        <span class="btn-icon" aria-hidden="true">🔊</span>
+        <span class="btn-label">Suara</span>
+        <span class="status-pill" id="sfxStatus">ON</span>
+      </button>
+
+      <button type="button" id="btnMusic" class="btn btn-toggle" aria-pressed="false" title="Musik Latar Romantis">
+        <span class="btn-icon" aria-hidden="true">🎵</span>
+        <span class="btn-label">Musik</span>
+        <span class="status-pill" id="musicStatus">OFF</span>
+      </button>
+
+      <button type="button" id="btnFullscreen" class="btn btn-toggle" aria-pressed="false" title="Mode Layar Penuh">
+        <span class="btn-icon" aria-hidden="true">⛶</span>
+        <span class="btn-label" id="fullscreenLabel">Fullscreen</span>
+      </button>
+    </div>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
